@@ -27,7 +27,7 @@ func TestParseProfileTypes(t *testing.T) {
 		},
 		{
 			name:  "all profile types",
-			input: []string{"cpu", "alloc_objects", "alloc_space", "inuse_objects", "inuse_space", "goroutines", "mutex_count", "mutex_duration", "block_count", "block_duration"},
+			input: []string{"cpu", "alloc_objects", "alloc_space", "inuse_objects", "inuse_space", "goroutine", "mutex_count", "mutex_duration", "block_count", "block_duration"},
 			expected: []pyroscope.ProfileType{
 				pyroscope.ProfileCPU,
 				pyroscope.ProfileAllocObjects,
@@ -72,7 +72,7 @@ func TestProfileTypeNames(t *testing.T) {
 			name:      "two profile types",
 			types:     []pyroscope.ProfileType{pyroscope.ProfileCPU, pyroscope.ProfileGoroutines},
 			wantLen:   2,
-			wantNames: []string{"cpu", "goroutines"},
+			wantNames: []string{"cpu", "goroutine"},
 		},
 		{
 			name:      "nil types returns empty",

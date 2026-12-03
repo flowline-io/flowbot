@@ -90,7 +90,7 @@ profiling:
   # server_address: "http://127.0.0.1:4040"
   # service_name: "flowbot"
   # environment: "development"
-  # profile_types: [cpu, alloc_objects, alloc_space, inuse_objects, inuse_space, goroutines]
+  # profile_types: [cpu, alloc_objects, alloc_space, inuse_objects, inuse_space, goroutine]
 
 # Outbound LLM PII anonymization via Presidio Analyzer (Compose profile: pii).
 # See .agents/notes/implemented/architecture/2026-09-18-llm-presidio-anonymizer.md
