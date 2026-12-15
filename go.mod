@@ -449,7 +449,7 @@ require (
 	github.com/puzpuzpuz/xsync/v4 v4.3.0 // indirect
 	github.com/redis/go-redis/extra/rediscmd/v9 v9.24.1 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	github.com/rhysd/actionlint v1.7.11 // indirect
+	github.com/rhysd/actionlint v1.7.12 // indirect
 	github.com/riverqueue/river v0.35.1 // indirect
 	github.com/riverqueue/river/cmd/river v0.31.0 // indirect
 	github.com/riverqueue/river/riverdriver v0.35.1 // indirect
